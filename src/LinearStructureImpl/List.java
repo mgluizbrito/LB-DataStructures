@@ -1,11 +1,11 @@
-package StructureImpl;
+package LinearStructureImpl;
 
 import exception.EmptyVectorException;
 import exception.FullVectorException;
 import exception.VectorInvalidPositionException;
-import interfaces.LinearStructure;
+import interfaces.LinearListStructure;
 
-public class List implements LinearStructure {
+public class List implements LinearListStructure {
 
     protected Object[] vector;
     protected int end = 0;
