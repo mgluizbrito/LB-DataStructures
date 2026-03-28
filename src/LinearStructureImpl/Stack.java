@@ -1,8 +1,8 @@
 package LinearStructureImpl;
 
-import interfaces.LinearStackStructure;
+import interfaces.LinearStack;
 
-public class Stack implements LinearStackStructure {
+public class Stack implements LinearStack {
 
     private List list;
 

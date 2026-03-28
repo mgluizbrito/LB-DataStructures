@@ -1,6 +1,6 @@
 package interfaces;
 
-public interface LinearListStructure extends LinearStructure{
+public interface LinearList extends LinearStructure{
 
     void insert(int pos, Object obj);
     Object remove(int pos);

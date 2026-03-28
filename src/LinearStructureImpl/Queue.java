@@ -1,8 +1,8 @@
 package LinearStructureImpl;
 
-import interfaces.LinearQueueStructure;
+import interfaces.LinearQueue;
 
-public class Queue implements LinearQueueStructure {
+public class Queue implements LinearQueue {
 
     private List list;
 

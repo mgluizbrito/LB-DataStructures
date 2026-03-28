@@ -3,9 +3,9 @@ package LinearStructureImpl;
 import exception.EmptyVectorException;
 import exception.FullVectorException;
 import exception.VectorInvalidPositionException;
-import interfaces.LinearListStructure;
+import interfaces.LinearList;
 
-public class List implements LinearListStructure {
+public class List implements LinearList {
 
     protected Object[] vector;
     protected int end = 0;
