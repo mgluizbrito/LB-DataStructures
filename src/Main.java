@@ -24,10 +24,10 @@ public class Main {
         ex03(scanner);
         System.out.println("-----------------------------------------");
 
-        ex04(scanner);
+        ex04();
         System.out.println("-----------------------------------------");
 
-        ex05(scanner);
+        ex05();
 
         scanner.close();
     }
@@ -127,7 +127,7 @@ public class Main {
      * pilha. Remova as strings separando-as
      * em duas pilhas para separar cartas pretas e vermelhas.
      */
-    public static void ex04(Scanner scanner) {
+    public static void ex04() {
         System.out.println("Ex04: Baralho em uma pilha");
 
         Stack pilhaPrincipal = new Stack(52);
@@ -168,7 +168,7 @@ public class Main {
      * vistas:
      *  decoração de lista; e  subclasse de estrutura linear.
      */
-    public static void ex05(Scanner scanner) {
+    public static void ex05() {
         System.out.println("Ex05: Implementando um deque com duas estratégias");
 
         // subclasse

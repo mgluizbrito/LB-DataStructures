@@ -86,7 +86,7 @@ public class List implements LinearList {
 
         for (int i = 0; i < end; i++) {
             sb.append(vector[i]);
-            sb.append(" ");
+            if (i < end - 1) sb.append(", ");
         }
 
         sb.append("]");
