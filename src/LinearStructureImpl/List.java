@@ -48,6 +48,7 @@ public class List implements LinearList {
         }
 
         end--;
+        vector[end] = null;
         return aux;
     }
 
@@ -83,8 +84,8 @@ public class List implements LinearList {
     public String toString(){
         StringBuilder sb = new StringBuilder("[");
 
-        for (Object obj : vector) {
-            sb.append(obj);
+        for (int i = 0; i < end; i++) {
+            sb.append(vector[i]);
             sb.append(" ");
         }
 

@@ -46,7 +46,7 @@ public class Queue implements LinearQueue {
 
     @Override
     public boolean isEmpty() {
-        return list.isFull();
+        return list.isEmpty();
     }
 
     @Override
