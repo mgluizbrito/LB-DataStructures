@@ -1,6 +1,4 @@
-import LinearStructureImpl.List;
-import LinearStructureImpl.Queue;
-import LinearStructureImpl.Stack;
+import LinearStructureImpl.*;
 
 import java.util.Scanner;
 import java.util.stream.IntStream;
@@ -171,6 +169,21 @@ public class Main {
      *  decoração de lista; e  subclasse de estrutura linear.
      */
     public static void ex05(Scanner scanner) {
-        System.out.println("Ex05: Implementando um deque de dois métodos");
+        System.out.println("Ex05: Implementando um deque com duas estratégias");
+
+        // subclasse
+        DequeSubclass dequeSub = new DequeSubclass(5);
+        dequeSub.addLast("B");
+        dequeSub.addFirst("A");
+        dequeSub.addLast("C");
+        System.out.println("Deque por Subclasse : " + dequeSub);
+
+        // decoração
+        DequeDecoration dequeDec = new DequeDecoration(5);
+        dequeDec.addLast("2");
+        dequeDec.addFirst("1");
+        dequeDec.addLast("3");
+        dequeDec.removeFirst();
+        System.out.println("Deque por Decoração: " + dequeDec);
     }
 }
